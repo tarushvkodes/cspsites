@@ -1,0 +1,24 @@
+.title,
+.author {
+    text-align: center;
+}
+
+.scene,
+.location,
+.stageDirection,
+.actor {
+    font-family: Arial, sans-serif;
+}
+
+.stageDirection {
+    font-size: xx-small;
+    font-style: italic;
+}
+
+.actor {
+    font-weight: bold;
+}
+
+.stageDirection span {
+    font-variant: small-caps;
+}
